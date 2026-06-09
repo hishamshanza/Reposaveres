@@ -2,8 +2,8 @@ from os import getenv
 from time import time
 
 class PyroConf(object):
-    API_ID = int(getenv("API_ID"))
-    API_HASH = getenv("API_HASH")
+    API_ID = int(getenv("34437217"))
+    API_HASH = getenv("e3d23047f69ea38cef9eec0fc1d1f94a")
     BOT_TOKEN = getenv("BOT_TOKEN")
     SESSION_STRING = getenv("SESSION_STRING")
     
